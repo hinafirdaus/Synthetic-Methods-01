@@ -1,4 +1,4 @@
-# Movie Recs (Colab Edition)
+# Movie Recommendation System (Google Colab Edition)
 
 A hands-on intro notebook for working with movie ratings data.
 This repo contains:
